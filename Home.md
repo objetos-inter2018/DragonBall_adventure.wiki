@@ -1,1 +1,1 @@
-Welcome to the DragonBall_adventure wiki!
+![Fondo](https://www.gratistodo.com/wp-content/uploads/2016/02/Dragon-Ball-Z-Wallpapers-HD-21-800x600.jpg)
